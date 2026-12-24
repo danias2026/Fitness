@@ -19,7 +19,7 @@ December 2026 content, so never reuse its names, dates, classes or figures as fa
 | Deep teal | `#26677F` | Mastheads, headlines on white, table headers, buttons, footers |
 | Bright teal | `#0097B6` | Alternate section bars, small labels, thin rules, cards |
 | Navy | `#00144F` | Main section bars, photo overlays, strong text |
-| Yellow | `#F8F32B` | Accent only: highlighted words on navy, or a call-to-action block with navy text |
+| Yellow | `#F8F32B` | Accent only: highlighted words on navy |
 | Pale aqua | `#CCEBF0` | Quote and callout boxes, soft backgrounds |
 | Soft aqua | `#B9D9DB` | Second color in large headlines on deep teal |
 | Light gray | `#F3F3F3` | Alternate table rows, card backgrounds |
@@ -51,6 +51,19 @@ Matched by eye from the newsletter:
 
 - **Anton**: headlines, usually all caps and tightly set.
 - **Poppins**: everything else. Small labels are all caps with wide letter spacing.
+
+### Social post look
+
+`brand/social-reference/` holds the holiday schedule posts as published. Follow these for
+social posts, schedules and email pieces:
+
+- White strip at the top with only the horizontal color logo, left aligned.
+- Class photo fading into navy on the left, with a large white Anton title over the navy.
+- Navy bar under the photo: `›` + white day or label + yellow detail.
+- Full-width Time / Class / Room table: times in deep teal, class names in bold navy with
+  the instructor underneath.
+- Bright teal footer. Sign-off in pale aqua + white, or a simple label and thin arrow.
+- Yellow is used for text on navy only, not as filled blocks or buttons.
 
 ### Elements
 
