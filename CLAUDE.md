@@ -1,0 +1,62 @@
+# J-Fit / MARJCC Fitness Center
+
+This repository holds marketing and communication pieces for the MARJCC fitness team.
+
+## Branding: applies to everything created here
+
+Use the J-Fit Pulse newsletter (`brand/newsletter-reference.webp`) as the guide for
+colors and element ideas in anything you create in this repository, unless the request
+says otherwise. Look at it before designing. `holiday-schedule-post/` shows the same look
+applied to social posts, at full resolution.
+
+It is a guide, not a template: choose the elements that suit the piece. Its text is
+December 2026 content, so never reuse its names, dates, classes or figures as facts.
+
+### Colors
+
+| Name | Hex | Use |
+| --- | --- | --- |
+| Deep teal | `#26677F` | Mastheads, headlines on white, table headers, buttons, footers |
+| Bright teal | `#0097B6` | Alternate section bars, small labels, thin rules, cards |
+| Navy | `#00144F` | Main section bars, photo overlays, strong text |
+| Yellow | `#F8F32B` | Accent only: highlighted words on navy, or a call-to-action block with navy text |
+| Pale aqua | `#CCEBF0` | Quote and callout boxes, soft backgrounds |
+| Soft aqua | `#B9D9DB` | Second color in large headlines on deep teal |
+| Light gray | `#F3F3F3` | Alternate table rows, card backgrounds |
+| White | `#FFFFFF` | Main background, text on dark colors |
+| Near black | `#111827` | Body text |
+
+Readability: never put yellow on white. On bright teal, use white for large text only and
+navy for small text. On white, keep bright teal to short labels.
+
+### Type
+
+Matched by eye from the newsletter:
+
+- **Anton**: headlines, usually all caps and tightly set.
+- **Poppins**: everything else. Small labels are all caps with wide letter spacing.
+
+### Elements
+
+- **Masthead**: deep teal band, two-tone Anton title (white + soft aqua), spaced caps tagline.
+- **Hero**: full-width class photo, huge white Anton word, short stacked lines below it.
+- **Section bars**: full-width, alternating navy and bright teal, starting with a small `›`.
+  Two-tone text: white + yellow on navy, white + navy on bright teal.
+- **Section opening**: small bright teal label above a deep teal Anton headline.
+- **Schedule tables**: deep teal header with spaced white caps, white/light gray rows, thin rules.
+- **Buttons**: deep teal rectangle, square corners, spaced white caps.
+- **Highlight cards**: 2x2 grid alternating deep teal and bright teal, Anton heading.
+- **Callouts and quotes**: pale aqua box, square corners.
+- **Class cards**: light gray card, rounded photo, deep teal category tag, one short line.
+- **People features**: photo beside label, Anton name and short bio.
+- **Footer**: deep teal band with a two-tone Anton sign-off.
+
+Flat color blocks, clean edges, plenty of white space. Use real, energetic class photos.
+
+The orange and purple Parkinson's flyers in the newsletter are partner artwork, not J-Fit
+branding. Do not take colors or styles from them, and do not redraw or recolor any logo.
+
+### Voice
+
+Short, upbeat, encouraging lines, often in threes: "Finish strong. Stay active. Feel your
+best." Refer to the center as "the J".
