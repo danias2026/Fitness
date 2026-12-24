@@ -4,13 +4,15 @@ This repository holds marketing and communication pieces for the MARJCC fitness 
 
 ## Branding: applies to everything created here
 
-Use the J-Fit Pulse newsletter (`brand/newsletter-reference.webp`) as the guide for
-colors and element ideas in anything you create in this repository, unless the request
-says otherwise. Look at it before designing. `holiday-schedule-post/` shows the same look
-applied to social posts, at full resolution.
+Before designing anything in this repository, look at both sets of brand examples and use
+them as the guide for colors and element ideas, unless the request says otherwise:
 
-It is a guide, not a template: choose the elements that suit the piece. Its text is
-December 2026 content, so never reuse its names, dates, classes or figures as facts.
+- `brand/newsletter-reference.webp`: the J-Fit Pulse newsletter.
+- `brand/social-reference/`: the three holiday schedule posts, as published. Where they
+  differ from the newsletter or from older pieces here, follow these.
+
+These are guides, not templates: choose the elements that suit the piece. Their text is
+December 2026 content, so never reuse the names, dates, classes or figures as facts.
 
 ### Colors
 
@@ -54,8 +56,8 @@ Matched by eye from the newsletter:
 
 ### Social post look
 
-`brand/social-reference/` holds the holiday schedule posts as published. Follow these for
-social posts, schedules and email pieces:
+`brand/social-reference/` holds the holiday schedule posts as published. Keep
+them in mind for everything created here, not only social posts:
 
 - White strip at the top with only the horizontal color logo, left aligned.
 - Class photo fading into navy on the left, with a large white Anton title over the navy.
