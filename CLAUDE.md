@@ -29,6 +29,22 @@ December 2026 content, so never reuse its names, dates, classes or figures as fa
 Readability: never put yellow on white. On bright teal, use white for large text only and
 navy for small text. On white, keep bright teal to short labels.
 
+### Logo
+
+Only use the logo files in `brand/logos/`. Never use a logo taken from another file (the
+newsletter, a PDF, a website), and never redraw, recolor, stretch or retype one.
+
+| File | Use |
+| --- | --- |
+| `horizontal-color.png` | Default, on white or very light backgrounds |
+| `horizontal-white.png` | On navy, teal or dark photos |
+| `horizontal-black.png` | One-color or black and white printing |
+| `stacked-color.png`, `stacked-white.png`, `stacked-black.png` | Same rules, for square or narrow spaces |
+
+The files are 1080 x 1080 with a transparent background and wide empty margins. Trim the
+margins when placing one. The artwork itself is about 615-650 px wide (horizontal) or
+320 px wide (stacked), so ask for a vector file before using it at large print sizes.
+
 ### Type
 
 Matched by eye from the newsletter:
@@ -54,7 +70,7 @@ Matched by eye from the newsletter:
 Flat color blocks, clean edges, plenty of white space. Use real, energetic class photos.
 
 The orange and purple Parkinson's flyers in the newsletter are partner artwork, not J-Fit
-branding. Do not take colors or styles from them, and do not redraw or recolor any logo.
+branding. Do not take colors or styles from them.
 
 ### Voice
 
